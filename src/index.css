@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #0A0F1A;
+    --bg-secondary: #0F1729;
+    --gold-accent: #C8A46B;
+    --gold-hover: #D8B882;
+    --glass-bg: rgba(18, 25, 40, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.1);
+  }
+
+  html {
+    background-color: #0A0F1A;
+    color: #F8FAFC;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0A0F1A;
+  }
+}
+
+.font-serif-luxury {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+
+.glass-panel {
+  background: rgba(18, 25, 40, 0.72);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-card-subtle {
+  background: linear-gradient(160deg, rgba(22, 31, 50, 0.72) 0%, rgba(12, 18, 30, 0.85) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Custom select appearance in dark mode */
+select option {
+  background-color: #0F1729;
+  color: #F8FAFC;
+}
